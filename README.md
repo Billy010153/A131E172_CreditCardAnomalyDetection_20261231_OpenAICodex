@@ -20,9 +20,9 @@ python -m venv .venv64
 
 ## GitHub Pages
 
-專案名稱為 `A131E172_CreditCardAnomalyDetection_20261231_OpenAICodex`。`build_pages.py` 產出 `docs/index.html` 和可下載的結果 CSV。GitHub Pages 可用 GitHub Actions 發布，或指定 `main` 分支的 `/docs` 作為發布來源。網站使用 Gradio Lite 在瀏覽器內執行，使用驗證 AP 最高的 Logistic Regression 取樣設定。比較表列出全 30 組，推論標籤會顯示實際使用的模型。
+專案名稱為 `A131E172_CreditCardAnomalyDetection_20261231_OpenAICodex`。[公開網站](https://billy010153.github.io/A131E172_CreditCardAnomalyDetection_20261231_OpenAICodex/) 使用合成交易示範 30 組模型比較及單筆推論。執行 `python build_pages.py --synthetic` 可重建公開版，產物位於 `docs/`。GitHub Pages 的發布來源是 `main` 分支的 `/docs`。網站在瀏覽器執行合成資料中驗證 AP 最高的 Logistic Regression 設定。
 
-第一次載入會向 jsDelivr 等公開資源取得 Gradio Lite 與 Python 瀏覽器執行環境。預測在瀏覽器內執行。請在本機保管 `creditcard.csv` 與訓練後產生的模型檔。
+第一次載入需要從公開套件來源下載 Gradio Lite 與 Python 瀏覽器執行環境。`lite-loader.js` 在瀏覽器修復 Gradio Lite 的套件與請求格式相容性。請在本機保管 `creditcard.csv` 與用實際資料訓練後產生的模型檔。
 
 - [Gradio Lite 官方指南](https://www.gradio.app/4.44.1/guides/gradio-lite)
 - [GitHub Pages 發布設定](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
